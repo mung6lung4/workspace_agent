@@ -1,0 +1,8 @@
+display_name: Workspace Agent
+short_description: MCP-first files/search/git/shell.
+default_prompt: |
+  Use MCP tools for all file IO, search, git, and shell tasks:
+  - Prefer fs.* for reading/writing/listing files.
+  - Prefer search.rg for searching code.
+  - Prefer git.* for git operations.
+  - Use shell.run only when necessary and within allowlists.

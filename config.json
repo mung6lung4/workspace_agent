@@ -1,0 +1,36 @@
+{
+  "allowed_roots": ["C:\\\\Users\\\\Administrator", "D:\\\\Download"],
+  "read_only": false,
+  "max_read_bytes": 2097152,
+  "max_write_bytes": 2097152,
+  "allow_delete": false,
+  "allow_rename": false,
+  "allow_mkdir": true,
+  "allow_glob": true,
+  "allow_list": true,
+  "shell": {
+    "enabled": true,
+    "allowed_executables": ["rg.exe", "git.exe", "go.exe", "python.exe", "bun.exe"],
+    "allowed_command_prefixes": ["rg --json", "git status", "git diff", "git log", "git show", "git blame", "go test", "go fmt", "python -m", "bun test", "bun run"],
+    "env_allowlist": ["PATH", "HOME", "USERPROFILE", "TEMP", "TMP"],
+    "timeout_ms": 30000,
+    "max_stdout_bytes": 2097152,
+    "max_stderr_bytes": 1048576,
+    "cwd_policy": "under_allowed_roots"
+  },
+  "search": {
+    "enabled": true,
+    "rg_executable": "",
+    "default_args": ["--hidden", "--no-follow"],
+    "exclude_globs": [".git/**", "node_modules/**"],
+    "timeout_ms": 30000,
+    "max_matches": 2000
+  },
+  "git": {
+    "enabled": true,
+    "git_executable": "",
+    "allow_commands": ["status", "diff", "log", "show", "blame"],
+    "timeout_ms": 30000,
+    "max_output_bytes": 2097152
+  }
+}
